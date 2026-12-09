@@ -1,4 +1,196 @@
-<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>WOKILAND · Cuentos infantiles</title>
-<style>body{font:17px/1.6 system-ui,sans-serif;margin:0;background:linear-gradient(160deg,#2a1d6b,#140e3a);color:#fff;min-height:100vh;display:flex;align-items:center;justify-content:center;text-align:center;padding:24px}img{width:160px;border-radius:36px;box-shadow:0 20px 50px #0008}h1{font-size:40px;margin:18px 0 4px;letter-spacing:2px}p{max-width:520px;margin:8px auto;color:#e6e0ff}a{color:#ffd34d}</style></head>
-<body><main><img src="icon.png" alt="WOKILAND"><h1>WOKILAND</h1><p>Cuentos infantiles ilustrados con voz y sonidos, para leer juntos antes de dormir. Una app de WOKITA Studio.</p><p>Illustrated bedtime stories with voice and sound effects, by WOKITA Studio.</p>
-<p><a href="privacidad.html">Política de privacidad / Privacy policy</a> · <a href="terminos.html">Términos / Terms</a></p><p>Contacto / Contact: <a href="mailto:wokitastudio@gmail.com">wokitastudio@gmail.com</a></p></main></body></html>
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>WOKILAND · Cuentos infantiles para leer y escuchar</title>
+<meta name="description" content="WOKILAND: más de 150 cuentos infantiles ilustrados, con narración y palabras mágicas que suenan. Sin publicidad. Una app de WOKITA Studio.">
+<meta property="og:title" content="WOKILAND · Cuentos infantiles para leer y escuchar">
+<meta property="og:description" content="Más de 150 cuentos infantiles ilustrados, con voz y sonidos. Sin publicidad.">
+<meta property="og:image" content="https://wokitastudio.github.io/icon.png">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#1b1446">
+<link rel="icon" href="img/icon-192.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#140e3a;--bg2:#1f1660;--card:#ffffff12;--line:#ffffff22;--tx:#fff;--mut:#d9d3ff;--gold:#ffc94d;--orange:#ff8a3d;--teal:#2ec4a6}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font:17px/1.6 "Bricolage Grotesque",system-ui,sans-serif;color:var(--tx);background:radial-gradient(1200px 700px at 80% -10%,#5a3fd6 0,transparent 60%),linear-gradient(170deg,var(--bg2),var(--bg) 60%);background-color:var(--bg);overflow-x:hidden}
+a{color:var(--gold)}
+.wrap{max-width:1080px;margin:0 auto;padding:0 16px}
+header{display:flex;align-items:center;justify-content:space-between;padding:16px 0}
+.brand{display:flex;align-items:center;gap:10px;font-weight:800;letter-spacing:1px;text-decoration:none;color:#fff}
+.brand img{width:40px;height:40px;border-radius:12px}
+.lang{display:flex;gap:4px;background:var(--card);border:1px solid var(--line);border-radius:99px;padding:3px}
+.lang button{all:unset;cursor:pointer;padding:4px 12px;border-radius:99px;font-weight:700;font-size:14px;color:var(--mut)}
+.lang button[aria-pressed=true]{background:#fff;color:#1b1446}
+.hero{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center;padding:40px 0 60px}
+.hero h1{font-size:clamp(38px,6vw,64px);line-height:1.05;margin:0 0 16px;font-weight:800}
+.hero h1 span{background:linear-gradient(90deg,var(--gold),var(--orange));-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero p.lead{font-size:20px;color:var(--mut);margin:0 0 28px;max-width:520px}
+.cta{display:inline-flex;align-items:center;gap:12px;background:#000;color:#fff;text-decoration:none;padding:12px 22px;border-radius:14px;border:1px solid #ffffff40;font-weight:700}
+.cta svg{width:26px;height:26px}
+.cta small{display:block!important;font-size:12px;font-weight:500;opacity:.8;line-height:1.1}
+.badges{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
+.badge{background:var(--card);border:1px solid var(--line);border-radius:99px;padding:6px 14px;font-size:14px;font-weight:700}
+.hero-art{position:relative}
+.hero-art img{width:100%;height:auto;border-radius:32px;box-shadow:0 30px 80px #0009;display:block}
+section{padding:56px 0}
+h2{font-size:clamp(28px,4vw,40px);margin:0 0 10px;font-weight:800;text-align:center}
+.sub{color:var(--mut);text-align:center;margin:0 auto 36px;max-width:620px}
+.feat{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.f{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:22px}
+.f .i{font-size:32px}
+.f h3{margin:8px 0 4px;font-size:20px}
+.f p{margin:0;color:var(--mut);font-size:16px}
+.shots{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding:4px 16px 16px;margin:0 -16px}
+.shots img{flex:0 0 auto;width:230px;height:auto;aspect-ratio:9/16;border-radius:20px;scroll-snap-align:center;box-shadow:0 14px 40px #0007}
+.video{max-width:360px;margin:0 auto;aspect-ratio:9/16;border-radius:24px;overflow:hidden;box-shadow:0 20px 60px #0008;background:#000}
+.video iframe{width:100%;height:100%;border:0}
+.parents{display:grid;grid-template-columns:repeat(2,1fr);gap:16px;max-width:820px;margin:0 auto}
+.p{display:flex;gap:14px;align-items:flex-start;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:18px}
+.p b{display:block}
+.p span{color:var(--mut);font-size:15px}
+.final{text-align:center;background:linear-gradient(135deg,#5a3fd6,#ff8a3d);border-radius:32px;padding:44px 20px;margin:20px 0 56px}
+.final h2{margin-bottom:8px}
+.final p{margin:0 0 24px;color:#fff}
+footer{border-top:1px solid var(--line);padding:28px 0 40px;color:var(--mut);font-size:15px;text-align:center}
+footer a{margin:0 8px}
+html:not([lang=en]) [data-l=en],html[lang=en] [data-l=es]{display:none!important}
+@media(max-width:820px){
+ .hero{grid-template-columns:1fr;padding-top:16px;gap:28px;text-align:center}
+ .hero p.lead{margin-inline:auto}
+ .badges{justify-content:center}
+ .hero-art{order:-1;max-width:420px;margin:0 auto}
+ .feat{grid-template-columns:1fr}
+ .parents{grid-template-columns:1fr}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+ <a class="brand" href="#"><img src="img/icon-192.png" alt="">WOKILAND</a>
+ <div class="lang" role="group" aria-label="Idioma / Language">
+  <button type="button" data-set="es" aria-pressed="true">ES</button>
+  <button type="button" data-set="en" aria-pressed="false">EN</button>
+ </div>
+</header>
+
+<div class="hero">
+ <div>
+  <h1><span data-l="es">Cuentos infantiles</span><span data-l="en">Bedtime stories</span><br><b data-l="es">para leer y escuchar</b><b data-l="en">to read and listen</b></h1>
+  <p class="lead" data-l="es">Más de 150 cuentos ilustrados, con narración y palabras mágicas que suenan mientras leen. Para compartir en familia antes de dormir.</p>
+  <p class="lead" data-l="en">150+ illustrated stories with narration and magic words that make sounds as you read. Made for families at bedtime.</p>
+  <a class="cta" href="https://play.google.com/store/apps/details?id=com.wokitastudio.wokiland" rel="noopener">
+   <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#34a853" d="M3.6 1.8 13.4 12 3.6 22.2c-.4-.2-.6-.6-.6-1.1V2.9c0-.5.2-.9.6-1.1z"/><path fill="#fbbc04" d="m16.8 8.6-3.4 3.4 3.4 3.4 3.8-2.2c.9-.5.9-1.8 0-2.3z"/><path fill="#4285f4" d="M3.6 1.8c.3-.2.8-.2 1.2 0l12 6.8-3.4 3.4z"/><path fill="#ea4335" d="m13.4 12 3.4 3.4-12 6.8c-.4.2-.9.2-1.2 0z"/></svg>
+   <span><small data-l="es">Muy pronto en</small><small data-l="en">Coming soon on</small>Google Play</span>
+  </a>
+  <div class="badges">
+   <span class="badge" data-l="es">🚫 Sin publicidad</span><span class="badge" data-l="en">🚫 No ads</span>
+   <span class="badge" data-l="es">🎁 30 clásicos gratis</span><span class="badge" data-l="en">🎁 30 free classics</span>
+   <span class="badge" data-l="es">🌍 17 idiomas</span><span class="badge" data-l="en">🌍 17 languages</span>
+  </div>
+ </div>
+ <div class="hero-art"><img src="img/perrito.webp" width="900" height="900" alt="Woki, el perrito de WOKILAND, volando sobre un libro"></div>
+</div>
+</div>
+
+<section>
+<div class="wrap">
+ <h2 data-l="es">Un mundo de cuentos</h2><h2 data-l="en">A world of stories</h2>
+ <p class="sub" data-l="es">Clásicos de siempre, cuentos del mundo, aventuras donde el chico elige qué pasa y cuentos tranquilos para dormir.</p>
+ <p class="sub" data-l="en">Timeless classics, stories from around the world, adventures where kids choose what happens, and calm stories for sleep.</p>
+ <div class="feat">
+  <div class="f"><div class="i">🔊</div><h3 data-l="es">Palabras que suenan</h3><h3 data-l="en">Words that sound</h3><p data-l="es">Las palabras en negrita hacen ruiditos: el lobo aúlla, la lluvia cae, Papá Noel se ríe.</p><p data-l="en">Bold words make sounds: the wolf howls, the rain falls, Santa laughs.</p></div>
+  <div class="f"><div class="i">🎙️</div><h3 data-l="es">Leé con tu voz</h3><h3 data-l="en">Read with your voice</h3><p data-l="es">Escuchen la narración o lean ustedes: al decir las palabras mágicas, suenan solas.</p><p data-l="en">Listen to the narrator, or read aloud yourself: say the magic words and they come alive.</p></div>
+  <div class="f"><div class="i">🗺️</div><h3 data-l="es">Aventuras: vos elegís</h3><h3 data-l="en">Choose your adventure</h3><p data-l="es">Cuentos con decisiones para los más grandes (7+). Cada camino termina distinto.</p><p data-l="en">Stories with choices for older kids (7+). Every path ends differently.</p></div>
+  <div class="f"><div class="i">🌙</div><h3 data-l="es">Hora de dormir</h3><h3 data-l="en">Sleep time</h3><p data-l="es">Modo lento, cuentos cortos y sonidos para dormir: lluvia, mar, fogata y más.</p><p data-l="en">Slow mode, short stories and sleep sounds: rain, sea, campfire and more.</p></div>
+  <div class="f"><div class="i">🧩</div><h3 data-l="es">Mini juegos</h3><h3 data-l="en">Mini games</h3><p data-l="es">Buscar personajes, memoria, rompecabezas y atrapar letras con los dibujos de los cuentos.</p><p data-l="en">Find the characters, memory, puzzles and catch-the-letters with the story art.</p></div>
+  <div class="f"><div class="i">🏅</div><h3 data-l="es">Premios por leer</h3><h3 data-l="en">Rewards for reading</h3><p data-l="es">Niveles, medallas, una mascota que crece y un avatar con disfraces para crear.</p><p data-l="en">Levels, medals, a pet that grows and an avatar with costumes to create.</p></div>
+ </div>
+</div>
+</section>
+
+<section>
+<div class="wrap">
+ <h2 data-l="es">Mirá cómo es</h2><h2 data-l="en">Take a look</h2>
+ <p class="sub" data-l="es">Deslizá para ver más.</p><p class="sub" data-l="en">Swipe to see more.</p>
+ <div class="shots" data-l="es">
+  <img src="img/es-1.webp" width="540" height="960" loading="lazy" alt="Más de 150 cuentos infantiles">
+  <img src="img/es-2.webp" width="540" height="960" loading="lazy" alt="Leé con tu voz">
+  <img src="img/es-3.webp" width="540" height="960" loading="lazy" alt="Sin publicidad">
+  <img src="img/es-4.webp" width="540" height="960" loading="lazy" alt="Aventuras: vos elegís">
+  <img src="img/es-5.webp" width="540" height="960" loading="lazy" alt="Juegos de buscar">
+  <img src="img/es-6.webp" width="540" height="960" loading="lazy" alt="Creá tu avatar">
+ </div>
+ <div class="shots" data-l="en">
+  <img src="img/en-1.webp" width="540" height="960" loading="lazy" alt="150+ stories">
+  <img src="img/en-2.webp" width="540" height="960" loading="lazy" alt="Read with your voice">
+  <img src="img/en-3.webp" width="540" height="960" loading="lazy" alt="No ads">
+  <img src="img/en-4.webp" width="540" height="960" loading="lazy" alt="Choose your adventure">
+  <img src="img/en-5.webp" width="540" height="960" loading="lazy" alt="Find the characters">
+  <img src="img/en-6.webp" width="540" height="960" loading="lazy" alt="Create your avatar">
+ </div>
+</div>
+</section>
+
+<section>
+<div class="wrap">
+ <h2 data-l="es">En 40 segundos</h2><h2 data-l="en">In 40 seconds</h2>
+ <p class="sub" data-l="es">Un recorrido rápido por la app.</p><p class="sub" data-l="en">A quick tour of the app.</p>
+ <div class="video" id="vid"></div>
+</div>
+</section>
+
+<section>
+<div class="wrap">
+ <h2 data-l="es">Pensada para familias</h2><h2 data-l="en">Made for families</h2>
+ <p class="sub" data-l="es">Tranquilidad para madres y padres.</p><p class="sub" data-l="en">Peace of mind for parents.</p>
+ <div class="parents">
+  <div class="p"><div>🚫</div><div><b data-l="es">Sin publicidad</b><b data-l="en">No ads</b><span data-l="es">Nunca. Ni banners ni videos.</span><span data-l="en">Ever. No banners, no videos.</span></div></div>
+  <div class="p"><div>🔒</div><div><b data-l="es">Ajustes para padres</b><b data-l="en">Parent settings</b><span data-l="es">Protegidos, para decidir qué se ve y qué no.</span><span data-l="en">Protected, so you decide what is shown.</span></div></div>
+  <div class="p"><div>🛡️</div><div><b data-l="es">Cuidamos los datos</b><b data-l="en">We protect data</b><span data-l="es">No vendemos datos. Sin fotos de chicos: se usa un avatar.</span><span data-l="en">We never sell data. No photos of kids: just an avatar.</span></div></div>
+  <div class="p"><div>🎁</div><div><b data-l="es">30 cuentos gratis para siempre</b><b data-l="en">30 stories free forever</b><span data-l="es">Y 7 días para probar todo sin pagar.</span><span data-l="en">Plus 7 days to try everything for free.</span></div></div>
+ </div>
+</div>
+</section>
+
+<div class="wrap">
+ <div class="final">
+  <h2 data-l="es">¿Qué cuento leemos hoy?</h2><h2 data-l="en">Which story tonight?</h2>
+  <p data-l="es">Descargá WOKILAND y empezá con los 30 clásicos gratis.</p><p data-l="en">Get WOKILAND and start with 30 free classics.</p>
+  <a class="cta" href="https://play.google.com/store/apps/details?id=com.wokitastudio.wokiland" rel="noopener">
+   <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#34a853" d="M3.6 1.8 13.4 12 3.6 22.2c-.4-.2-.6-.6-.6-1.1V2.9c0-.5.2-.9.6-1.1z"/><path fill="#fbbc04" d="m16.8 8.6-3.4 3.4 3.4 3.4 3.8-2.2c.9-.5.9-1.8 0-2.3z"/><path fill="#4285f4" d="M3.6 1.8c.3-.2.8-.2 1.2 0l12 6.8-3.4 3.4z"/><path fill="#ea4335" d="m13.4 12 3.4 3.4-12 6.8c-.4.2-.9.2-1.2 0z"/></svg>
+   <span><small data-l="es">Muy pronto en</small><small data-l="en">Coming soon on</small>Google Play</span>
+  </a>
+ </div>
+</div>
+
+<footer>
+ <div class="wrap">
+  <div><a href="privacidad.html"><span data-l="es">Política de privacidad</span><span data-l="en">Privacy policy</span></a>·<a href="terminos.html"><span data-l="es">Términos</span><span data-l="en">Terms</span></a>·<a href="mailto:wokitastudio@gmail.com">wokitastudio@gmail.com</a></div>
+  <p>© 2026 WOKITA Studio</p>
+ </div>
+</footer>
+
+<script>
+(function(){
+ var V={es:'0kbkPwlL-cI',en:'weKwtOFUtX0'};
+ function setLang(l){
+  document.documentElement.lang=l;
+  document.querySelectorAll('.lang button').forEach(function(b){b.setAttribute('aria-pressed',b.dataset.set===l)});
+  document.getElementById('vid').innerHTML='<iframe src="https://www.youtube-nocookie.com/embed/'+V[l]+'" title="WOKILAND" loading="lazy" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe>';
+  try{localStorage.setItem('wl-lang',l)}catch(e){}
+ }
+ var saved=null;try{saved=localStorage.getItem('wl-lang')}catch(e){}
+ var nav=(navigator.language||'es').slice(0,2);
+ setLang(saved||(nav==='es'?'es':'en'));
+ document.querySelectorAll('.lang button').forEach(function(b){b.onclick=function(){setLang(b.dataset.set)}});
+})();
+</script>
+</body>
+</html>
