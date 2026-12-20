@@ -170,7 +170,7 @@ footer a{margin:0 8px}
   if(LIVE)document.querySelectorAll('[data-k="soon"]').forEach(function(e){e.textContent=t.avail||'Get it on'});
   document.querySelectorAll('[data-ka]').forEach(function(e){e.alt=t[e.dataset.ka]});
   document.getElementById('mdesc').content=t.desc;
-  var s='';for(var i=1;i<=6;i++)s+='<img src="img/'+l+'-'+i+'.webp" width="540" height="960" loading="lazy" alt="WOKILAND '+i+'">';
+  var s='';for(var i=1;i<=5;i++)s+='<img src="img/'+l+'-'+i+'.webp" width="540" height="960" loading="lazy" alt="WOKILAND '+i+'">';
   document.getElementById('shots').innerHTML=s;
   document.getElementById('vid').innerHTML='<iframe src="https://www.youtube-nocookie.com/embed/'+V[l]+'" title="WOKILAND" loading="lazy" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe>';
   sel.value=l;try{localStorage.setItem('wl-lang',l)}catch(e){}
